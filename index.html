@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nazwa Hasanah</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior:smooth;
+  .card p {
+  white-space: nowrap;
+}
+}
+
+body{
+  background: linear-gradient(#0f172a,#020617);
+  color:white;
+  overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 50px;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  position:sticky;
+  top:0;
+}
+
+nav h1{
+  color:#7dd3fc;
+}
+
+nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+nav ul li{
+  cursor:pointer;
+  transition:0.3s;
+}
+
+nav ul li:hover{
+  color:#7dd3fc;
+}
+
+/* HERO */
+.hero{
+  height:50vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:50px;
+  flex-wrap:wrap;
+  text-align:center;
+}
+
+.hero img{
+  width:220px;
+  border-radius:50%;
+  box-shadow:0 0 30px #7dd3fc;
+  animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-15px);}
+  100%{transform:translateY(0);}
+}
+
+.typing{
+  border-right:2px solid #7dd3fc;
+  white-space:nowrap;
+  overflow:hidden;
+  width:0;
+  animation:typing 3s steps(30,end) forwards, blink .7s infinite;
+}
+
+@keyframes typing{to{width:100%;}}
+@keyframes blink{50%{border-color:transparent;}}
+
+.btn{
+  margin-top:20px;
+  padding:10px 25px;
+  border:none;
+  border-radius:20px;
+  background:linear-gradient(45deg,#38bdf8,#7dd3fc);
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+}
+
+/* SECTION */
+section{
+  padding:80px 20px;
+  text-align:center;
+  opacity:0;
+  transform:translateY(50px);
+  transition:1s;
+}
+
+section.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* CARD */
+.cards{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.card{
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding:20px;
+  margin:10px;
+  border-radius:20px;
+  width:260px;
+  transition:0.3s;
+  box-shadow:0 0 20px rgba(125,211,252,0.2);
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.05);
+}
+
+/* ANIMASI BINTANG */
+.star{
+  position:fixed;
+  width:2px;
+  height:2px;
+  background:white;
+  animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+  from{opacity:0.2;}
+  to{opacity:1;}
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>Nazwa Hasanah</h1>
+  <ul>
+    <li onclick="scrollToSection('home')">Home</li>
+    <li onclick="scrollToSection('about')">About</li>
+    <li onclick="scrollToSection('activity')">Kegiatan</li>
+    <li onclick="scrollToSection('contact')">Contact</li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="home">
+  <img src="foto1.jpeg">
+  <div>
+    <h2 class="typing">Halo, Saya Nazwa Hasanah</h2>
+    <p>Pelajar yang suka desain web & teknologi</p>
+    <button class="btn" onclick="scrollToSection('activity')">Lihat Kegiatan</button>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>Tentang Saya</h2>
+  <p>perkenalkan, saya Nazwa Hasanah. Saya adalah seorang pelajar yang menyukai dunia teknologi
+    dan desain web.Saya percaya bahwa setiap langkah kecil dalam belajar 
+    akan membawa saya lebih dekat menuju impian.Dengan semangat dan rasa ingin tahu,
+    saya terus mencoba hal baru dan mengembangkan diri menjadi lebih baik setiap harinya..</p>
+</section>
+
+<!-- KEGIATAN LEBARAN -->
+<section id="activity">
+  <h2>Kegiatan Saat Lebaran 🌙✨</h2>
+
+  <div class="cards">
+
+    <video controls>
+  <source src="video1.mp4" type="video/mp4">
+</video>
+      <h3>Silaturahmi</h3>
+      <p>class="typing-text">
+        Saat Lebaran, sebelum berangkat sholat AID pertama yang kami lakukan saling bermaa maafan.
+        Momen ini sangat hangat dan penuh kebahagiaan.walaupun lebaran kali ini LdR an sama ayah
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Makan Bersama</h3>
+      <img src="foto01.jpeg">
+      <p>class="typing-text">
+        Saya menikmati kumpul bersama keluarga besar dan makan makan bersama keluarga tercinta.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Jalan-jalan</h3>
+      <img src="foto02.jpeg">
+      <p>class="typing-text">class="typing-text">
+        Setelah Lebaran, saya pergi jalan-jalan bersama teman dan nonton bioskop
+        untuk menikmati liburan.
+      </p>
+    </div>
+    <div class="cards">
+
+    <video controls>
+  <source src="video maur.mp4" type="video/mp4">
+</video>
+      <h3>Nginap di rumah RAPIT</h3>
+      <p>
+        Sebelum masuk kuliah saya dan teman saya nginap di rumah rapit (MAURRRRR)
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Kontak</h2>
+  <p>Email: nazwapasaribu17@email.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Nazwa Hasanah</p>
+</footer>
+
+<script>
+// SCROLL
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+
+// ANIMASI SCROLL
+const sections=document.querySelectorAll("section");
+window.addEventListener("scroll",()=>{
+  sections.forEach(sec=>{
+    if(sec.getBoundingClientRect().top < window.innerHeight-100){
+      sec.classList.add("show");
+    }
+  });
+});
+
+// BINTANG RANDOM
+for(let i=0;i<50;i++){
+  let star=document.createElement("div");
+  star.classList.add("star");
+  star.style.top=Math.random()*100+"%";
+  star.style.left=Math.random()*100+"%";
+  document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html>
